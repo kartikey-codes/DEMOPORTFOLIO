@@ -6,7 +6,7 @@ import {
   Annotation,
 } from "react-simple-maps";
 
-const Map = () => {
+const WorldMap = () => {
   return (
     <ComposableMap
       projection="geoAzimuthalEqualArea"
@@ -47,4 +47,4 @@ const Map = () => {
   );
 };
 
-export default Map;
+export default WorldMap;

@@ -34,16 +34,18 @@ const ProjectCard = ({
           />
 
           <div className='absolute inset-0 flex justify-end m-3 card-img_hover'>
-            <div
+            <button
+              type='button'
               onClick={() => window.open(source_code_link, "_blank")}
-              className='black-gradient w-10 h-10 rounded-full flex justify-center items-center cursor-pointer'
+              aria-label='View source code'
+              className='black-gradient w-10 h-10 rounded-full flex justify-center items-center cursor-pointer border-0'
             >
               <img
                 src={github}
                 alt='source code'
                 className='w-1/2 h-1/2 object-contain'
               />
-            </div>
+            </button>
           </div>
         </div>
 
